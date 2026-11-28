@@ -268,7 +268,7 @@ DualReasoning shows great promise in incorporating messy medication information 
 
 * (Sep 3, 2021) Our paper "The Challenge of Vernacular and Classical Chinese Cross-Register Authorship Attribution" was accepted by [the *Second Conference on Computational Humanities Research*](https://2021.computational-humanities-research.org/conference/) (*CHR 2021*).
 
-* (Sep 1, 2021) I presented our paper ["A Call for Clarity in Contemporary Authorship Attribution Evaluation"](https://aclanthology.org/2021.ranlp-main.132.pdf) at *RANLP 2021* via Zoom.
+* (Sep 1, 2021) I presented our paper ["A Call for Clarity in Contemporary Authorship Attribution Evaluation"](https://aclanthology.org/2021.ranlp-1.132.pdf) at *RANLP 2021* via Zoom.
 
 * (Aug 17, 2021) The *Reproducible Authorship Attribution Benchmark Tasks* (RAABT v1.0) was released on [Zenodo](https://zenodo.org/record/5213898).
 
