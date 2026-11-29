@@ -236,7 +236,7 @@ DualReasoning shows great promise in incorporating messy medication information 
 
 * (Aug 15, 2022) Our new paper ["Reproduction and Replication of an Adversarial Stylometry Experiment"](https://arxiv.org/abs/2208.07395) was released on arXiv.
 
-* (Jun 28, 2022) I presented our paper "The Many Voices of Du Ying: Revisiting the Disputed Writings of Lu Xun and Zhou Zuoren" at *DH 2022*. The Book of Abstracts is [available here](https://dh2022.dhii.asia/dh2022bookofabsts.pdf). [Watch the presentation](https://confit.atlas.jp/guide/event/dh2022/session/LP7-03/entries) if registered.
+* (Jun 28, 2022) I presented our paper "The Many Voices of Du Ying: Revisiting the Disputed Writings of Lu Xun and Zhou Zuoren" at *DH 2022*. The Book of Abstracts is [available here](https://web.archive.org/web/20220726153630/https://dh2022.dhii.asia/dh2022bookofabsts.pdf). [Watch the presentation](https://confit.atlas.jp/guide/event/dh2022/session/LP7-03/entries) if registered.
 
 * (Jun 14, 2022) Our paper "Mandarin Tone Sandhi Realization: Evidence from Large Speech Corpora" was accepted by the *23rd INTERSPEECH Conference (INTERSPEECH 2022)*.
 
@@ -279,7 +279,7 @@ DualReasoning shows great promise in incorporating messy medication information 
 * (Apr 23, 2021) I presented our paper at *EACL 2021*. We also made [a poster](https://drive.google.com/file/d/1teLOJTU4RNAIVEOkH7s5-2uLpPkw19qn/view?usp=sharing).
  
 
-* (Apr 16, 2021) Our long abstract ["Cross-Register Authorship Attribution Using Vernacular and Classical Chinese Texts"](https://zenodo.org/record/4886596#.YRNTpNNAphE) was accepted by the [*Digital Humanities Benelux 2021*](https://2021.dhbenelux.org/) (*DH Benelux 2021*).
+* (Apr 16, 2021) Our long abstract ["Cross-Register Authorship Attribution Using Vernacular and Classical Chinese Texts"](https://doi.org/10.5281/zenodo.4886596) was accepted by the [*Digital Humanities Benelux 2021*](https://web.archive.org/web/20220628084043/https://2021.dhbenelux.org/) (*DH Benelux 2021*).
 
 * (Jan 11, 2021) Our long paper ["Mode Effects' Challenge to Authorship Attribution"](https://aclanthology.org/2021.eacl-main.97.pdf) was accepted by [the *16th Conference of the European Chapter of the Association for Computational Linguistics*](https://2021.eacl.org/) (*EACL 2021*).
 
