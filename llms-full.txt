@@ -92,7 +92,6 @@ Haining studies how AI and data shape care, access, and policy, and who gets lef
 
 ## Service
 - Data Analytics Editor, Digital Humanities Quarterly (2024-present); co-editor of a forthcoming DHQ special issue, "AI for Digital Humanities: Research Problems and Critical Approaches"; on the editorial team of the DHQ special issue "AI Pedagogy" (2026-present, with Julia Flanders and Amanda Licastro).
-- Research Affiliate, Center for Rare Book Conservation and Restoration Research, Wuhan University.
 - Reviewer for journals including Nature Communications, Artificial Intelligence, Research Evaluation, Humanities & Social Sciences Communications, Digital Scholarship in the Humanities, College & Research Libraries, Journal of Academic Librarianship, IEEE JBHI, Scientific Reports; and for AMIA, ACL Rolling Review, iConference, DH, ASIS&T, RANLP.
 
 ## Book
@@ -195,8 +194,6 @@ DualReasoning shows great promise in incorporating messy medication information 
 * (Apr 15, 2024) I presented the manuscript titled ["A Content-Based Novelty Measure for Scholarly Publications: A Proof of Concept"](https://link.springer.com/chapter/10.1007/978-3-031-57867-0_31) at *iConference 2024*.
 
 * (Mar 13, 2024) I delivered a presentation titled "AI4Library" at *Nankai University*, covering the fundamentals of LLMs, their capabilities, surrounding hype, and their applications within librarianship.
-
-* (Jan 31, 2024) I joined the *Center for Rare Book Conservation and Restoration Research* at Wuhan University as a Research Affiliate.
 
 * (Jan 29, 2024) I joined [*Digital Humanities Quarterly*](https://www.digitalhumanities.org/dhq/) as Data Analytics Editor.
 
