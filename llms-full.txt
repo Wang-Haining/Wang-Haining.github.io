@@ -110,7 +110,7 @@ Hi 👋, I'm a postdoctoral fellow in Biostatistics and Health Data Science at t
 
 * (Dec 25, 2026) Two of our papers are up! 🎉
 
-    * ["Social Determinants of Health and Alcohol-Associated Hepatitis in the *All of Us* Research Program"](https://doi.org/10.64898/2026.12.19.26371017), a preprint on *medRxiv*.
+    * ["Social Determinants of Health and Alcohol-Associated Hepatitis in the *All of Us* Research Program"](https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1), a preprint on *medRxiv*.
 
     * With the DHQ team: ["Emerging from Cocoon. Refactoring Digital Humanities Quarterly as a Static Publication"](https://journal.code4lib.org/articles/18631), in *Code4Lib Journal*.
 
@@ -325,7 +325,7 @@ DualReasoning shows great promise in incorporating messy medication information 
 
 ## Preprints
 
-- Xiong, C., Wang, H., Jiang, S., Wang, Y., Liu, X., Tu, W., Lai, D., Song, Q., Yang, B., Liangpunsakul, S., & Su, J. (2026). Social determinants of health and alcohol-associated hepatitis in the All of Us Research Program. *medRxiv*. https://doi.org/10.64898/2026.12.19.26371017 (pdf: https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1.full.pdf) [topics: health]
+- Xiong, C., Wang, H., Jiang, S., Wang, Y., Liu, X., Tu, W., Lai, D., Song, Q., Yang, B., Liangpunsakul, S., & Su, J. (2026). Social determinants of health and alcohol-associated hepatitis in the All of Us Research Program. *medRxiv*. https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1 (pdf: https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1.full.pdf) [topics: health]
 - Wang, H., Chen, Y., Arif, M., Pal, D., Xiong, C., Liu, H., Liangpunsakul, S., Desai, A. P., Tu, W., Gawrieh, S., & Su, J. (2026). MedDx, a training-free AI phenotyping model, identifies alcohol use disorder in cirrhosis with hepatologist-level agreement. *medRxiv*. https://doi.org/10.64898/2026.11.25.26368618 (pdf: https://www.medrxiv.org/content/10.64898/2026.11.25.26368618v1.full.pdf, code: https://github.com/Su-informatics-lab/aud) [topics: nlp, health]
 - Wang, H., & Su, J. (2026). Funding deadlines act as a zeitgeber for science. *bioRxiv*. https://doi.org/10.64898/2026.10.10.758253 (pdf: https://www.biorxiv.org/content/10.64898/2026.10.10.758253v1.full.pdf, code: https://github.com/Wang-Haining/zeitgeber) [topics: metasci]
 - Wang, H. (2026). The prestige precedes the prize: Top-journal papers and new federal grants. *SocArXiv*. https://doi.org/10.31235/osf.io/cf5u8_v1 (code: https://github.com/Wang-Haining/prestige-precedes-prize) [topics: metasci]
@@ -421,7 +421,7 @@ Code: https://github.com/Su-informatics-lab/aud
 Alcohol use disorder (AUD) is often under-documented in patients with cirrhosis, which delays treatment. Expert chart review of clinical notes can identify under-documented AUD, but is not scalable. We propose MedDx, an open-weight, training-free, and engine-agnostic language model, to phenotype AUD using clinical notes in patients with cirrhosis. We benchmarked MedDx on a 485-patient study cohort sampled from the 14,406-patient Indiana Cirrhosis Registry, using a chart-review-based reference as ground truth. MedDx agreed with the ground truth at three-class Cohen's kappa 0.92, against 0.67 for the AUD diagnosis code. It agreed with one hepatologist at 0.85 on all 485 charts and with a second at 0.82 on 186 charts, on which the two hepatologists agreed at 0.87. Weighted to the registry, its sensitivity was 98% and specificity 94%, against 63% and 96% for the AUD diagnosis code, and 61% of an estimated 6,223 patients with AUD had no AUD diagnosis by the first cirrhosis diagnosis. MedDx is openly available as an off-the-shelf, equitable, and auditable tool to identify AUD.
 
 ## Xiong, Wang, Jiang, Wang, Liu, Tu, Lai, Song, Yang, Liangpunsakul & Su (2026), Social determinants of health and alcohol-associated hepatitis in the All of Us Research Program, medRxiv
-Link: https://doi.org/10.64898/2026.12.19.26371017
+Link: https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1
 
 Alcohol-associated hepatitis (AH) is a severe form of alcohol-associated liver disease, but its association with social determinants of health is poorly characterized. This cohort study of 253,432 adults in the All of Us Research Program (version 7), with electronic health records, lifestyle survey data and no AH before enrollment, followed participants for a median of 3.0 years; 249 developed AH. Social determinant models adjusted for high-risk drinking (AUDIT-C), demographics and comorbidities. High-risk drinking had the strongest association with AH (adjusted hazard ratio 13.06). Adverse social determinants, each modeled separately, were also associated with AH: Medicaid coverage (aHR 4.36) and no insurance (4.05) vs employer-sponsored insurance, income below $10,000 vs $35,000-$100,000 (3.97), other housing arrangements vs owning (6.89), and unemployment vs employment (3.02). Of 4 alcohol use disorder-related polygenic scores, 2 were nominally associated with AH in European-ancestry participants (aHRs 1.30 and 1.46; the latter remained significant after false discovery rate correction); associations in African-ancestry participants were not significant. Assessing social risk alongside alcohol screening may clarify AH risk.
 
