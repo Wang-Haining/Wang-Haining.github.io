@@ -55,6 +55,7 @@
   </script>
   <meta name="robots" content="index, follow, max-image-preview:large" />
 
+  <link rel="preload" href="/static/fonts/SourceSansPro-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link href="https://hainingwang.org/static/fonts/fonts.css?v=2" rel="stylesheet">
 
     <link rel="stylesheet" type="text/css" href="https://hainingwang.org/theme/stylesheet/style.min.css">
@@ -76,7 +77,7 @@
   <link rel="stylesheet" type="text/css" href="https://hainingwang.org/theme/font-awesome/css/brands.css">
   <link rel="stylesheet" type="text/css" href="https://hainingwang.org/theme/font-awesome/css/solid.css">
 
-  <link rel="stylesheet" type="text/css" href="https://hainingwang.org/static/custom.css?v=12">
+  <link rel="stylesheet" type="text/css" href="https://hainingwang.org/static/custom.css?v=13">
 
   <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon">
   <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
@@ -159,7 +160,7 @@
         "url": "https://hainingwang.org/",
         "name": "Haining Wang, PhD | NLP and Health Data Science | Indiana University",
         "description": "Haining Wang, PhD (Indiana University School of Medicine), studies how AI and data shape care, access, and policy, and who gets left out. News, papers, and projects.",
-        "isPartOf": {"@id": "https://hainingwang.org/#website"},        "mainEntity": {"@id": "https://hainingwang.org/#person"},        "dateModified": "2026-12-25"
+        "isPartOf": {"@id": "https://hainingwang.org/#website"},        "mainEntity": {"@id": "https://hainingwang.org/#person"},        "dateModified": "2026-12-28"
       }
     ]
   }
@@ -187,181 +188,172 @@
 </aside>
   <main>
 
-<nav>
-  <a href="https://hainingwang.org/">Home</a>
-
-  <a href="/research">Research</a>
-  <a href="/teaching/">Teaching</a>
-  <a href="/resource">Resource</a>
-  <a href="/contact">Contact</a>
-
-
-</nav>
-
+<nav aria-label="Main">
+  <a href="https://hainingwang.org/" aria-current="page">Home</a>  <a href="/research">Research</a>  <a href="/teaching/">Teaching</a>  <a href="/resource">Resource</a>  <a href="/contact">Contact</a></nav>
 <article class="single page-home home">
   <div>
-    <p>Hi 👋, I'm a postdoctoral fellow in Biostatistics and Health Data Science at the Indiana University School of Medicine, with a PhD in Information Science from Indiana University. I study how AI and data shape care, access, and policy, and who gets left out. On care, my language models find <a href="https://doi.org/10.64898/2026.11.25.26368618">alcohol use disorder that diagnosis codes miss</a>, in clinical notes and <a href="https://dualr.hainingwang.org">medication lists</a>. On access, I <a href="https://doi.org/10.1057/s41599-026-08465-5">audit whether AI serves library patrons fairly</a>, and I <a href="https://doi.org/10.1007/s11192-025-05386-z">teach models to rewrite scientific abstracts for high school readers</a>. On policy, I use causal inference to test <a href="/research#metasci">whether NIH and NSF policies do what they promise</a>.</p>
+    <p>Hi 👋, I&rsquo;m a postdoctoral fellow in Biostatistics and Health Data Science at the Indiana University School of Medicine, with a PhD in Information Science from Indiana University. I study how AI and data shape care, access, and policy, and who gets left out. On care, my language models find <a href="https://doi.org/10.64898/2026.11.25.26368618">alcohol use disorder that diagnosis codes miss</a>, in clinical notes and <a href="https://dualr.hainingwang.org">medication lists</a>. On access, I <a href="https://doi.org/10.1057/s41599-026-08465-5">audit whether AI serves library patrons fairly</a>, and I <a href="https://doi.org/10.1007/s11192-025-05386-z">teach models to rewrite scientific abstracts for high school readers</a>. On policy, I use causal inference to test <a href="/research#metasci">whether NIH and NSF policies do what they promise</a>.</p>
 <p><br></p>
-<h3>What's New</h3>
+<h3>What&rsquo;s New</h3>
 <ul>
 <li>
 <p>(Dec 25, 2026) Two of our papers are up! 🎉</p>
 <ul>
 <li>
-<p><a href="https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1">"Social Determinants of Health and Alcohol-Associated Hepatitis in the <em>All of Us</em> Research Program"</a>, a preprint on <em>medRxiv</em>.</p>
+<p><a href="https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1">&ldquo;Social Determinants of Health and Alcohol-Associated Hepatitis in the <em>All of Us</em> Research Program&rdquo;</a>, a preprint on <em>medRxiv</em>.</p>
 </li>
 <li>
-<p>With the DHQ team: <a href="https://journal.code4lib.org/articles/18631">"Emerging from Cocoon. Refactoring Digital Humanities Quarterly as a Static Publication"</a>, in <em>Code4Lib Journal</em>.</p>
+<p>With the DHQ team: <a href="https://journal.code4lib.org/articles/18631">&ldquo;Emerging from Cocoon. Refactoring Digital Humanities Quarterly as a Static Publication&rdquo;</a>, in <em>Code4Lib Journal</em>.</p>
 </li>
 </ul>
 </li>
 <li>
-<p>(Dec 14, 2026) My paper <a href="https://arxiv.org/pdf/2609.14842">"Ending the NIH Embargo Accelerated Public Access to Funded Research, But Substantial Delays Remain"</a> was accepted at <em>PNAS</em>! 🎉</p>
+<p>(Dec 14, 2026) My paper <a href="https://arxiv.org/pdf/2609.14842">&ldquo;Ending the NIH Embargo Accelerated Public Access to Funded Research, But Substantial Delays Remain&rdquo;</a> was accepted at <em>PNAS</em>! 🎉</p>
 </li>
 <li>
-<p>(Nov 27, 2026) Our new preprint <a href="https://doi.org/10.64898/2026.11.25.26368618">"MedDx, a Training-Free AI Phenotyping Model, Identifies Alcohol Use Disorder in Cirrhosis with Hepatologist-Level Agreement"</a> is on <em>medRxiv</em>: a locally deployable language model reads clinical notes and identifies alcohol use disorder at hepatologist level (much more accurate than ICD codes). The skill and code are open on <a href="https://github.com/Su-informatics-lab/aud">GitHub</a>.</p>
+<p>(Nov 27, 2026) Our new preprint <a href="https://doi.org/10.64898/2026.11.25.26368618">&ldquo;MedDx, a Training-Free AI Phenotyping Model, Identifies Alcohol Use Disorder in Cirrhosis with Hepatologist-Level Agreement&rdquo;</a> is on <em>medRxiv</em>: a locally deployable language model reads clinical notes and identifies alcohol use disorder at hepatologist level (much more accurate than ICD codes). The skill and code are open on <a href="https://github.com/Su-informatics-lab/aud">GitHub</a>.</p>
 </li>
 <li>
-<p>(Nov 19, 2026) I gave the <a href="https://claude.ai/artifact/1dbZhF4BwfGHwRs6nkYbDF">"Who Wrote This?"</a> lecture again, this time online for Dr. Xiaojun Yuan's <em>Information in the 21st Century</em> course at the University at Albany.</p>
+<p>(Nov 19, 2026) I gave the <a href="https://claude.ai/artifact/1dbZhF4BwfGHwRs6nkYbDF">&ldquo;Who Wrote This?&rdquo;</a> lecture again, this time online for Dr. Xiaojun Yuan&rsquo;s <em>Information in the 21st Century</em> course at the University at Albany.</p>
 </li>
 <li>
-<p>(Nov 10, 2026) Our poster, <a href="https://drive.google.com/file/d/1_7QAk8PAkIo2ASaMTJuSQrUSyqX8Kyd8/view?usp=sharing">"Agentic Delphi for Phenotyping Immune-Related Acute Kidney Injury in Cancer Patients with Immunotherapies"</a>, was nominated as a distinguished poster at <em>AMIA 2026</em> in Dallas! 🎉 Seven AI agents debate like a cancer panel over whether immunotherapy caused a patient's kidney injury. Thanks to everyone who stopped by 👋</p>
+<p>(Nov 10, 2026) Our poster, <a href="https://drive.google.com/file/d/1_7QAk8PAkIo2ASaMTJuSQrUSyqX8Kyd8/view?usp=sharing">&ldquo;Agentic Delphi for Phenotyping Immune-Related Acute Kidney Injury in Cancer Patients with Immunotherapies&rdquo;</a>, was nominated as a distinguished poster at <em>AMIA 2026</em> in Dallas! 🎉 Seven AI agents debate like a cancer panel over whether immunotherapy caused a patient&rsquo;s kidney injury. Thanks to everyone who stopped by 👋</p>
 </li>
 <li>
-<p>(Oct 15, 2026) I gave a guest lecture on stylometry, <a href="https://claude.ai/artifact/1dbZhF4BwfGHwRs6nkYbDF">"Who Wrote This? Fingerprints and Disguises in the Age of LLMs"</a>, in Dr. Allen Riddell's <em>Digital Humanities</em> course at Indiana University. The <a href="/teaching/stylometry/">stylometry lab</a> that goes with it is free and open to anyone: four real cases you can run in your browser 🔍 The full lecture is now <a href="https://youtu.be/PBQCpIYYFSo">on YouTube</a> too 🎬</p>
+<p>(Oct 15, 2026) I gave a guest lecture on stylometry, <a href="https://claude.ai/artifact/1dbZhF4BwfGHwRs6nkYbDF">&ldquo;Who Wrote This? Fingerprints and Disguises in the Age of LLMs&rdquo;</a>, in Dr. Allen Riddell&rsquo;s <em>Digital Humanities</em> course at Indiana University. The <a href="/teaching/stylometry/">stylometry lab</a> that goes with it is free and open to anyone: four real cases you can run in your browser 🔍 The full lecture is now <a href="https://youtu.be/PBQCpIYYFSo">on YouTube</a> too 🎬</p>
 </li>
 <li>
 <p>(Oct 14, 2026) Three more preprints on federal funding and research careers 📈</p>
 <ul>
 <li>
-<p><a href="https://doi.org/10.64898/2026.10.10.758253">"Funding Deadlines Act as a Zeitgeber for Science"</a>: NIH grant deadlines set the rhythm of US biomedical preprints, which pile up in the weeks before each due date.</p>
+<p><a href="https://doi.org/10.64898/2026.10.10.758253">&ldquo;Funding Deadlines Act as a Zeitgeber for Science&rdquo;</a>: NIH grant deadlines set the rhythm of US biomedical preprints, which pile up in the weeks before each due date.</p>
 </li>
 <li>
-<p><a href="https://doi.org/10.31235/osf.io/cf5u8_v1">"The Prestige Precedes the Prize: Top-Journal Papers and New Federal Grants"</a>: scientists with top-journal papers win more NIH and NSF grants, but the gap is already there before the paper comes out.</p>
+<p><a href="https://doi.org/10.31235/osf.io/cf5u8_v1">&ldquo;The Prestige Precedes the Prize: Top-Journal Papers and New Federal Grants&rdquo;</a>: scientists with top-journal papers win more NIH and NSF grants, but the gap is already there before the paper comes out.</p>
 </li>
 <li>
-<p><a href="https://doi.org/10.64898/2026.10.09.758109">"NIH's Dedicated K23 Trial Pathway Was Associated with More K-Trial Leadership but No Detectable Gain in New Trials"</a>: more K23 awardees led the trial their award paid for, but not more new trials.</p>
+<p><a href="https://doi.org/10.64898/2026.10.09.758109">&ldquo;NIH&rsquo;s Dedicated K23 Trial Pathway Was Associated with More K-Trial Leadership but No Detectable Gain in New Trials&rdquo;</a>: more K23 awardees led the trial their award paid for, but not more new trials.</p>
 </li>
 </ul>
 </li>
 <li>
-<p>(Oct 9, 2026) I gave a talk, <a href="https://docs.google.com/presentation/d/15hKXCZrcalAw1tPTERviEkrZv3_v0n3u/edit?usp=sharing">"LLMs for Knowledge Extraction and Phenotyping: Systems 1, 2, and Beyond"</a>, in the ARDaC session of the <em>AlcHepNet–ITAALD Annual Meeting</em> in Indianapolis: when should an LLM answer fast, and when should it slow down and reason? 🧠</p>
+<p>(Oct 9, 2026) I gave a talk, <a href="https://docs.google.com/presentation/d/15hKXCZrcalAw1tPTERviEkrZv3_v0n3u/edit?usp=sharing">&ldquo;LLMs for Knowledge Extraction and Phenotyping: Systems 1, 2, and Beyond&rdquo;</a>, in the ARDaC session of the <em>AlcHepNet–ITAALD Annual Meeting</em> in Indianapolis: when should an LLM answer fast, and when should it slow down and reason? 🧠</p>
 </li>
 <li>
 <p>(Oct 4, 2026) Two new preprints on how US funders count and fund science 📊</p>
 <ul>
 <li>
-<p><a href="https://arxiv.org/abs/2610.03443">"Still Funded, No Longer Counted: How NIH's 2025 Award Reviews Changed What the Government Counts as Minority Health Research"</a>: many minority health projects kept their funding but quietly dropped out of NIH's count.</p>
+<p><a href="https://arxiv.org/abs/2610.03443">&ldquo;Still Funded, No Longer Counted: How NIH&rsquo;s 2025 Award Reviews Changed What the Government Counts as Minority Health Research&rdquo;</a>: many minority health projects kept their funding but quietly dropped out of NIH&rsquo;s count.</p>
 </li>
 <li>
-<p><a href="https://doi.org/10.31235/osf.io/9qpb7_v1">"The Shape of NSF Openness to Newcomers: Same Share, Fewer Doors"</a>: newcomers kept the same share of NSF grants in 2026, but fewer doors were open to them, especially outside R1 universities.</p>
+<p><a href="https://doi.org/10.31235/osf.io/9qpb7_v1">&ldquo;The Shape of NSF Openness to Newcomers: Same Share, Fewer Doors&rdquo;</a>: newcomers kept the same share of NSF grants in 2026, but fewer doors were open to them, especially outside R1 universities.</p>
 </li>
 </ul>
 </li>
 <li>
-<p>(Sep 19, 2026) AI drafts don't sound like you? Try <a href="https://github.com/Wang-Haining/your_voice">your-voice</a>: it strips the AI tone from your drafts and learns to write the way you do 😉</p>
+<p>(Sep 19, 2026) AI drafts don&rsquo;t sound like you? Try <a href="https://github.com/Wang-Haining/your_voice">your-voice</a>: it strips the AI tone from your drafts and learns to write the way you do 😉</p>
 </li>
 <li>
-<p>(Sep 18, 2026) My new preprint <a href="https://arxiv.org/pdf/2609.19552">"Funding the Runners-Up Beats a Golden Ticket"</a> is out: NSF's proposed golden ticket works (almost) like a lottery, judging by rejected ICLR submissions 🎟️</p>
+<p>(Sep 18, 2026) My new preprint <a href="https://arxiv.org/pdf/2609.19552">&ldquo;Funding the Runners-Up Beats a Golden Ticket&rdquo;</a> is out: NSF&rsquo;s proposed golden ticket works (almost) like a lottery, judging by rejected ICLR submissions 🎟️</p>
 </li>
 <li>
-<p>(Sep 13, 2026) My new preprint <a href="https://arxiv.org/pdf/2609.14842">"Ending the NIH Embargo Accelerated Public Access to Funded Research, But Substantial Delays Remain"</a> is out: NIH-funded papers go public faster now, but most still aren't free a week after publication.</p>
+<p>(Sep 13, 2026) My new preprint <a href="https://arxiv.org/pdf/2609.14842">&ldquo;Ending the NIH Embargo Accelerated Public Access to Funded Research, But Substantial Delays Remain&rdquo;</a> is out: NIH-funded papers go public faster now, but most still aren&rsquo;t free a week after publication.</p>
 </li>
 <li>
 <p>(Aug 14, 2026) Two papers are out! 🎉</p>
 <ul>
 <li>
-<p><a href="https://doi.org/10.1057/s41599-026-08465-5">"Fairness Evaluation of Large Language Models in Academic Library Reference Services"</a>, in <em>Humanities and Social Sciences Communications</em>: we found no meaningful bias across six leading LLMs, a credible null and good news for library reference services.</p>
+<p><a href="https://doi.org/10.1057/s41599-026-08465-5">&ldquo;Fairness Evaluation of Large Language Models in Academic Library Reference Services&rdquo;</a>, in <em>Humanities and Social Sciences Communications</em>: we found no meaningful bias across six leading LLMs, a credible null and good news for library reference services.</p>
 </li>
 <li>
-<p><a href="https://doi.org/10.17879/replicationresearch-2026-9414">"Reproduction and Replication of an Adversarial Stylometry Experiment"</a>, in <em>Replication Research</em>: manual obfuscation methods really do hold up against authorship attribution.<br><span class="osbadges"><a href="https://doi.org/10.5281/zenodo.18729526" title="Open Code"><img src="https://hainingwang.org/images/badges/opencode.png" alt="Open Code" height="28" style="height:28px;width:auto;max-width:none;border-radius:0;vertical-align:middle;margin-right:6px;"></a><a href="https://doi.org/10.5281/zenodo.18729526" title="Open Materials"><img src="https://hainingwang.org/images/badges/openmaterial.png" alt="Open Materials" height="28" style="height:28px;width:auto;max-width:none;border-radius:0;vertical-align:middle;margin-right:6px;"></a><a href="https://doi.org/10.5281/zenodo.18729526" title="Open Data"><img src="https://hainingwang.org/images/badges/opendata.png" alt="Open Data" height="28" style="height:28px;width:auto;max-width:none;border-radius:0;vertical-align:middle;margin-right:6px;"></a><a href="https://doi.org/10.5281/zenodo.21807707" title="Reproducibility Certificate"><img src="https://hainingwang.org/images/badges/reprocert.svg" alt="Reproducibility Certificate" height="28" style="height:28px;width:auto;max-width:none;border-radius:0;vertical-align:middle;margin-right:6px;"></a><a href="https://doi.org/10.5281/zenodo.21807854" title="Open Review"><img src="https://hainingwang.org/images/badges/openreview.svg" alt="Open Review" height="28" style="height:28px;width:auto;max-width:none;border-radius:0;vertical-align:middle;margin-right:6px;"></a></span></p>
+<p><a href="https://doi.org/10.17879/replicationresearch-2026-9414">&ldquo;Reproduction and Replication of an Adversarial Stylometry Experiment&rdquo;</a>, in <em>Replication Research</em>: manual obfuscation methods really do hold up against authorship attribution.<br><span class="osbadges"><a href="https://doi.org/10.5281/zenodo.18729526" title="Open Code"><img src="https://hainingwang.org/images/badges/opencode.png" alt="Open Code" height="28" style="height:28px;width:auto;max-width:none;border-radius:0;vertical-align:middle;margin-right:6px;"></a><a href="https://doi.org/10.5281/zenodo.18729526" title="Open Materials"><img src="https://hainingwang.org/images/badges/openmaterial.png" alt="Open Materials" height="28" style="height:28px;width:auto;max-width:none;border-radius:0;vertical-align:middle;margin-right:6px;"></a><a href="https://doi.org/10.5281/zenodo.18729526" title="Open Data"><img src="https://hainingwang.org/images/badges/opendata.png" alt="Open Data" height="28" style="height:28px;width:auto;max-width:none;border-radius:0;vertical-align:middle;margin-right:6px;"></a><a href="https://doi.org/10.5281/zenodo.21807707" title="Reproducibility Certificate"><img src="https://hainingwang.org/images/badges/reprocert.svg" alt="Reproducibility Certificate" height="28" style="height:28px;width:auto;max-width:none;border-radius:0;vertical-align:middle;margin-right:6px;"></a><a href="https://doi.org/10.5281/zenodo.21807854" title="Open Review"><img src="https://hainingwang.org/images/badges/openreview.svg" alt="Open Review" height="28" style="height:28px;width:auto;max-width:none;border-radius:0;vertical-align:middle;margin-right:6px;"></a></span></p>
 </li>
 </ul>
 </li>
 <li>
-<p>(Jul 21, 2026) I gave an invited lightning talk, "Can AI Serve Everyone Equally? Auditing Fairness in LLM-Powered Reference," at the <em>AI Literacy &amp; Learning for Libraries, Archives, and Museums (LAMs) Summit</em>, <em>Library of Congress</em>, Washington, DC.</p>
+<p>(Jul 21, 2026) I gave an invited lightning talk, &ldquo;Can AI Serve Everyone Equally? Auditing Fairness in LLM-Powered Reference,&rdquo; at the <em>AI Literacy &amp; Learning for Libraries, Archives, and Museums (LAMs) Summit</em>, <em>Library of Congress</em>, Washington, DC.</p>
 </li>
 <li>
-<p>(May 27, 2026) Our half-day short course, <a href="https://mbswonline.com/program/">"Practical Large Language Models: Foundations and Applications"</a>, was successfully delivered at <em>MBSW 2026</em> in Carmel, Indiana, together with Drs. Jiang Bian, Xing He, and Yuhang Jiang. </p>
+<p>(May 27, 2026) Our half-day short course, <a href="https://mbswonline.com/program/">&ldquo;Practical Large Language Models: Foundations and Applications&rdquo;</a>, was successfully delivered at <em>MBSW 2026</em> in Carmel, Indiana, together with Drs. Jiang Bian, Xing He, and Yuhang Jiang. </p>
 </li>
 <li>
-<p>(Mar 20, 2026) DualR is live! 💊 Our clinical risk tool is now at <a href="https://dualr.hainingwang.org">dualr.hainingwang.org</a>. DualR asks a simple question, <em>given that a patient took this drug, how likely are they to have this disease?</em>, and turns any medication list into a portable risk score. Across the All of Us Research Program and Indiana's largest clinical data network (N &gt; 1.3M), it flagged alcohol use disorder more than 300 days before diagnosis and performed consistently across race, gender, and social determinants of health.</p>
+<p>(Mar 20, 2026) DualR is live! 💊 Our clinical risk tool is now at <a href="https://dualr.hainingwang.org">dualr.hainingwang.org</a>. DualR asks a simple question, <em>given that a patient took this drug, how likely are they to have this disease?</em>, and turns any medication list into a portable risk score. Across the All of Us Research Program and Indiana&rsquo;s largest clinical data network (N &gt; 1.3M), it flagged alcohol use disorder more than 300 days before diagnosis and performed consistently across race, gender, and social determinants of health.</p>
 </li>
 <li>
-<p>(Nov 17, 2025) Our poster, <a href="https://drive.google.com/file/d/1r9FAD9tLjCtWvCUjI-enLxQ4FxUeflFd/view?usp=sharing">"Thinking, Fast and Slow: DualReasoning Enhances Clinical Knowledge Extraction from Large Language Models"</a>, was nominated as a distinguished poster at <em>AMIA 2025</em>!</p>
+<p>(Nov 17, 2025) Our poster, <a href="https://drive.google.com/file/d/1r9FAD9tLjCtWvCUjI-enLxQ4FxUeflFd/view?usp=sharing">&ldquo;Thinking, Fast and Slow: DualReasoning Enhances Clinical Knowledge Extraction from Large Language Models&rdquo;</a>, was nominated as a distinguished poster at <em>AMIA 2025</em>!</p>
 </li>
 <li>
-<p>(Nov 8, 2025) Our short course, "Practical Large Language Models: Foundations and Applications," has been accepted by <em>MBSW 2026</em>!</p>
+<p>(Nov 8, 2025) Our short course, &ldquo;Practical Large Language Models: Foundations and Applications,&rdquo; has been accepted by <em>MBSW 2026</em>!</p>
 </li>
 <li>
-<p>(Oct 21, 2025) Our paper <a href="https://journal.code4lib.org/articles/18501">"Building and Deploying the Digital Humanities Quarterly Recommender System"</a> is out in <em>Code4Lib Journal</em>! 🎉 As the Data Analytics team at <em>DHQ</em>, we open-sourced <a href="https://github.com/Digital-Humanities-Quarterly/DHQ-similar-papers"><em>DHQ</em>'s recommender system</a>. With <em>DHQ</em>'s corpus (also fully open) and self-explanatory code, it is a good starting point for CS/DS/LIS students interested in building their first retrieval system.</p>
+<p>(Oct 21, 2025) Our paper <a href="https://journal.code4lib.org/articles/18501">&ldquo;Building and Deploying the Digital Humanities Quarterly Recommender System&rdquo;</a> is out in <em>Code4Lib Journal</em>! 🎉 As the Data Analytics team at <em>DHQ</em>, we open-sourced <a href="https://github.com/Digital-Humanities-Quarterly/DHQ-similar-papers"><em>DHQ</em>&rsquo;s recommender system</a>. With <em>DHQ</em>&rsquo;s corpus (also fully open) and self-explanatory code, it is a good starting point for CS/DS/LIS students interested in building their first retrieval system.</p>
 </li>
 <li>
-<p>(Aug 18, 2025) Excited to share that our ACCESS Explore request, "Practice-Informed, Explainable Multi-Agent Decision Support for Immune-Related Acute Kidney Injury (irAKI) Phenotyping" (MED250055), has been approved!</p>
+<p>(Aug 18, 2025) Excited to share that our ACCESS Explore request, &ldquo;Practice-Informed, Explainable Multi-Agent Decision Support for Immune-Related Acute Kidney Injury (irAKI) Phenotyping&rdquo; (MED250055), has been approved!</p>
 </li>
 <li>
-<p>(Aug 3, 2025) I gave an invited talk, <a href="https://docs.google.com/presentation/d/1l9XvvgIIPtDGAPmZ9hQDdLs4AVYYyLYh2GQtTsA--rQ/edit?usp=sharing">"Thinking, Fast and Slow: DualReasoning Enhances Clinical Knowledge Extraction from Large Language Models"</a>, at the <em>International Conference on Intelligent Biology and Medicine (ICIBM 2025)</em>.</p>
+<p>(Aug 3, 2025) I gave an invited talk, <a href="https://docs.google.com/presentation/d/1l9XvvgIIPtDGAPmZ9hQDdLs4AVYYyLYh2GQtTsA--rQ/edit?usp=sharing">&ldquo;Thinking, Fast and Slow: DualReasoning Enhances Clinical Knowledge Extraction from Large Language Models&rdquo;</a>, at the <em>International Conference on Intelligent Biology and Medicine (ICIBM 2025)</em>.</p>
 </li>
 <li>
-<p>(Jul 19, 2025) Our paper <a href="https://rdcu.be/ew0mK">"Science Out of Its Ivory Tower: Improving Accessibility with Reinforcement Learning"</a> is out in <em>Scientometrics</em>! 🎉</p>
+<p>(Jul 19, 2025) Our paper <a href="https://rdcu.be/ew0mK">&ldquo;Science Out of Its Ivory Tower: Improving Accessibility with Reinforcement Learning&rdquo;</a> is out in <em>Scientometrics</em>! 🎉</p>
 </li>
 <li>
-<p>(Jul 8, 2025) Our new preprint <a href="https://arxiv.org/pdf/2507.04224">"Fairness Evaluation of Large Language Models in Academic Library Reference Services"</a> is out! TL;DR: Current LLMs show a promising degree of readiness to support equitable and contextually appropriate communication in academic library reference services.</p>
+<p>(Jul 8, 2025) Our new preprint <a href="https://arxiv.org/pdf/2507.04224">&ldquo;Fairness Evaluation of Large Language Models in Academic Library Reference Services&rdquo;</a> is out! TL;DR: Current LLMs show a promising degree of readiness to support equitable and contextually appropriate communication in academic library reference services.</p>
 </li>
 <li>
-<p>(May 20, 2025) I presented "Thinking, Fast and Slow: Knowledge Extraction to Facilitate Phenotyping Using Drug Records in Real-World Data" at the <em>Midwest Biopharmaceutical Statistics Workshop (MBSW 2025)</em>. Check out our <a href="https://docs.google.com/presentation/d/1-Y8gy-lIWCWFLPSgMY0186Z2rNDb4-lLJhVsc3FnyXU/edit?usp=sharing">DualReasoning</a>, which enables effective and secure use of medication records through simple chat with LLMs.</p>
+<p>(May 20, 2025) I presented &ldquo;Thinking, Fast and Slow: Knowledge Extraction to Facilitate Phenotyping Using Drug Records in Real-World Data&rdquo; at the <em>Midwest Biopharmaceutical Statistics Workshop (MBSW 2025)</em>. Check out our <a href="https://docs.google.com/presentation/d/1-Y8gy-lIWCWFLPSgMY0186Z2rNDb4-lLJhVsc3FnyXU/edit?usp=sharing">DualReasoning</a>, which enables effective and secure use of medication records through simple chat with LLMs.</p>
 </li>
 <li>
 <p>(May 9, 2025) I successfully defended my PhD dissertation, <em>Defending Against Authorship Attribution Attacks with Large Language Models</em>. I am deeply grateful to my committee members: Dr. Allen Riddell (Chair), Dr. John Walsh, Dr. Kahyun Choi, Dr. Staša Milojević, and Dr. Xiaozhong Liu. I also extend my sincere thanks to Dr. Sandra Kübler for her guidance. Check out the <a href="https://docs.google.com/presentation/d/1-qUwhibta21vMB2wuhsTfsztl3sJVB6PLdg_6w9hwYQ/edit?usp=sharing">slides</a> and <a href="https://hdl.handle.net/2022/33626">manuscript</a>.</p>
 </li>
 <li>
-<p>(Mar 20, 2025) I presented "Improving Scholarship Accessibility With Reinforcement Learning" at <em>iConference 2025</em>, hosted at Indiana University Bloomington. Our jargon-busting AI paper became a Best Paper finalist. <a href="https://publicera.kb.se/ir/article/view/47530">Give it a read!</a></p>
+<p>(Mar 20, 2025) I presented &ldquo;Improving Scholarship Accessibility With Reinforcement Learning&rdquo; at <em>iConference 2025</em>, hosted at Indiana University Bloomington. Our jargon-busting AI paper became a Best Paper finalist. <a href="https://publicera.kb.se/ir/article/view/47530">Give it a read!</a></p>
 </li>
 <li>
-<p>(Feb 12, 2025) I presented a poster titled <a href="https://drive.google.com/file/d/11o0DyC-K7RS7Zmgpo7NR0iyxYNpowN_H/view?usp=sharing">"Thinking, Fast and Slow: DualReasoning Enhances Clinical Knowledge Extraction from Large Language Models"</a> at the <em>Regenstrief Healthcare AI Conference</em>.<br>
+<p>(Feb 12, 2025) I presented a poster titled <a href="https://drive.google.com/file/d/11o0DyC-K7RS7Zmgpo7NR0iyxYNpowN_H/view?usp=sharing">&ldquo;Thinking, Fast and Slow: DualReasoning Enhances Clinical Knowledge Extraction from Large Language Models&rdquo;</a> at the <em>Regenstrief Healthcare AI Conference</em>.<br>
 DualReasoning shows great promise in incorporating messy medication information for chronic disease phenotyping (e.g., diabetes and hypertension) while remaining fully privacy-preserving.</p>
 </li>
 <li>
 <p>(Dec 27, 2024) Our <em>DSH</em> paper on the disputed early essays of Lu Xun and Zhou Zuoren is out. <a href="https://doi.org/10.1093/llc/fqae084">Give it a read!</a></p>
 </li>
 <li>
-<p>(Dec 18, 2024) I presented "Simplifying Scholarly Abstracts for Accessible Digital Libraries Using Language Models" at <em>JCDL 2024</em>.</p>
+<p>(Dec 18, 2024) I presented &ldquo;Simplifying Scholarly Abstracts for Accessible Digital Libraries Using Language Models&rdquo; at <em>JCDL 2024</em>.</p>
 </li>
 <li>
-<p>(Oct 24, 2024) Our new preprint is out! <a href="https://arxiv.org/abs/2410.17088">"Science Out of Its Ivory Tower: Improving Accessibility with Reinforcement Learning"</a> simplifies scholarly abstracts from postgraduate 🧑‍🎓 to high-school 🧑‍🏫 reading levels without sacrificing faithfulness or quality. All of this is done by <a href="https://github.com/Wang-Haining/RLAM">RL-tuning a Gemma-2B</a>.</p>
+<p>(Oct 24, 2024) Our new preprint is out! <a href="https://arxiv.org/abs/2410.17088">&ldquo;Science Out of Its Ivory Tower: Improving Accessibility with Reinforcement Learning&rdquo;</a> simplifies scholarly abstracts from postgraduate 🧑‍🎓 to high-school 🧑‍🏫 reading levels without sacrificing faithfulness or quality. All of this is done by <a href="https://github.com/Wang-Haining/RLAM">RL-tuning a Gemma-2B</a>.</p>
 </li>
 <li>
-<p>(Oct 15, 2024) I presented <a href="https://drive.google.com/file/d/151F-KPfJtaGgt6jn-tIjrK0HgMNve_1P/view?usp=sharing">"Language Modeling: From Teaching to Incentivizing"</a> at the <em>IU Computational Linguistics Discussion Group</em>.</p>
+<p>(Oct 15, 2024) I presented <a href="https://drive.google.com/file/d/151F-KPfJtaGgt6jn-tIjrK0HgMNve_1P/view?usp=sharing">&ldquo;Language Modeling: From Teaching to Incentivizing&rdquo;</a> at the <em>IU Computational Linguistics Discussion Group</em>.</p>
 </li>
 <li>
-<p>(Sep 28, 2024) I presented "Science Out of Its Ivory Tower: Improving Accessibility with Reinforcement Learning" at the <em>ILS Doctoral Research Forum 2024</em> and won 🥇.</p>
+<p>(Sep 28, 2024) I presented &ldquo;Science Out of Its Ivory Tower: Improving Accessibility with Reinforcement Learning&rdquo; at the <em>ILS Doctoral Research Forum 2024</em> and won 🥇.</p>
 </li>
 <li>
-<p>(Aug 7, 2024) Our new preprint <a href="https://arxiv.org/abs/2408.03899">"Simplifying Scholarly Abstracts for Accessible Digital Libraries"</a> is now online. We introduced a novel corpus designed to simplify scholarly abstracts and demonstrated that mainstream LLMs perform well with straightforward supervised fine-tuning. Although the improvement doesn't yet make the content fully understandable for a middle-school audience, these models provide a strong baseline for further enhancement.</p>
+<p>(Aug 7, 2024) Our new preprint <a href="https://arxiv.org/abs/2408.03899">&ldquo;Simplifying Scholarly Abstracts for Accessible Digital Libraries&rdquo;</a> is now online. We introduced a novel corpus designed to simplify scholarly abstracts and demonstrated that mainstream LLMs perform well with straightforward supervised fine-tuning. Although the improvement doesn&rsquo;t yet make the content fully understandable for a middle-school audience, these models provide a strong baseline for further enhancement.</p>
 </li>
 <li>
-<p>(May 1, 2024) I joined Dr. Jing Su's lab as a research intern on the GAIPA project (Graph Artificial Intelligence for Precision Identification of Alcohol Use Disorder) in the Department of Biostatistics and Health Data Science at Indiana University School of Medicine.</p>
+<p>(May 1, 2024) I joined Dr. Jing Su&rsquo;s lab as a research intern on the GAIPA project (Graph Artificial Intelligence for Precision Identification of Alcohol Use Disorder) in the Department of Biostatistics and Health Data Science at Indiana University School of Medicine.</p>
 </li>
 <li>
 <p>(Apr 30, 2024) I passed my proposal defense for my PhD dissertation.</p>
 </li>
 <li>
-<p>(Apr 15, 2024) I presented the manuscript titled <a href="https://link.springer.com/chapter/10.1007/978-3-031-57867-0_31">"A Content-Based Novelty Measure for Scholarly Publications: A Proof of Concept"</a> at <em>iConference 2024</em>.</p>
+<p>(Apr 15, 2024) I presented the manuscript titled <a href="https://link.springer.com/chapter/10.1007/978-3-031-57867-0_31">&ldquo;A Content-Based Novelty Measure for Scholarly Publications: A Proof of Concept&rdquo;</a> at <em>iConference 2024</em>.</p>
 </li>
 <li>
-<p>(Mar 13, 2024) I delivered a presentation titled "AI4Library" at <em>Nankai University</em>, covering the fundamentals of LLMs, their capabilities, surrounding hype, and their applications within librarianship.</p>
+<p>(Mar 13, 2024) I delivered a presentation titled &ldquo;AI4Library&rdquo; at <em>Nankai University</em>, covering the fundamentals of LLMs, their capabilities, surrounding hype, and their applications within librarianship.</p>
 </li>
 <li>
 <p>(Jan 29, 2024) I joined <a href="https://www.digitalhumanities.org/dhq/"><em>Digital Humanities Quarterly</em></a> as Data Analytics Editor.</p>
 </li>
 <li>
-<p>(Jan 18, 2024) My invited column <a href="https://montrealethics.ai/defending-against-authorship-identification-attacks/">"Defending Against Authorship Identification Attacks"</a> was published by the <em>Montreal AI Ethics Institute</em>.</p>
+<p>(Jan 18, 2024) My invited column <a href="https://montrealethics.ai/defending-against-authorship-identification-attacks/">&ldquo;Defending Against Authorship Identification Attacks&rdquo;</a> was published by the <em>Montreal AI Ethics Institute</em>.</p>
 </li>
 <li>
-<p>(Jan 8, 2024) The manuscript for NovEval, <a href="https://arxiv.org/abs/2401.03642">"A Content-Based Novelty Measure for Scholarly Publications: A Proof of Concept"</a>, is up. I will be presenting it at <em>iConference 2024</em>.</p>
+<p>(Jan 8, 2024) The manuscript for NovEval, <a href="https://arxiv.org/abs/2401.03642">&ldquo;A Content-Based Novelty Measure for Scholarly Publications: A Proof of Concept&rdquo;</a>, is up. I will be presenting it at <em>iConference 2024</em>.</p>
 </li>
 <li>
-<p>(Oct 7, 2023) NovEval (pronounced as "Nawv-Ee-val") demo is now <a href="https://zenodo.org/records/10485173">online</a>! This GPT-2-based model evaluates scientific novelty automatically, and its assessments align well with human evaluation. It's still in beta, and I would love to hear your feedback😉!</p>
+<p>(Oct 7, 2023) NovEval (pronounced as &ldquo;Nawv-Ee-val&rdquo;) demo is now <a href="https://zenodo.org/records/10485173">online</a>! This GPT-2-based model evaluates scientific novelty automatically, and its assessments align well with human evaluation. It&rsquo;s still in beta, and I would love to hear your feedback😉!</p>
 </li>
 <li>
 <p>(Oct 5, 2023) I successfully completed my qualifying defense🎉. The committee consisted of Dr. Allen Riddell (Chair), Dr. Xiaozhong Liu, and Dr. Staša Milojević (Minor Advisor).</p>
@@ -369,22 +361,22 @@ DualReasoning shows great promise in incorporating messy medication information 
 <li>
 <p>(Oct 4, 2023) Our new papers are available on arXiv. Check them out!</p>
 <ul>
-<li><a href="https://arxiv.org/abs/2310.01568">"Defending Against Authorship Identification Attacks"</a></li>
-<li><a href="https://arxiv.org/abs/2310.00436">"Enhancing Representation Generalization in Authorship Identification"</a></li>
-<li><a href="https://arxiv.org/abs/2310.01440">"The Many Voices of Duying: Revisiting the Disputed Essays Between Lu Xun and Zhou Zuoren"</a></li>
+<li><a href="https://arxiv.org/abs/2310.01568">&ldquo;Defending Against Authorship Identification Attacks&rdquo;</a></li>
+<li><a href="https://arxiv.org/abs/2310.00436">&ldquo;Enhancing Representation Generalization in Authorship Identification&rdquo;</a></li>
+<li><a href="https://arxiv.org/abs/2310.01440">&ldquo;The Many Voices of Duying: Revisiting the Disputed Essays Between Lu Xun and Zhou Zuoren&rdquo;</a></li>
 </ul>
 </li>
 <li>
-<p>(May 19, 2023) I delivered a lightning talk introducing our jargon-busting AI at <em>LEADING Forum 2022</em>. You can access our poster titled "Science Out of the Ivory Tower: Scientific Abstract Simplification for Everyone" <a href="https://drive.google.com/file/d/1zKazj-khPamNUSwZMxdbOqQMQ8vYFEfg/view?usp=share_link">here</a>.</p>
+<p>(May 19, 2023) I delivered a lightning talk introducing our jargon-busting AI at <em>LEADING Forum 2022</em>. You can access our poster titled &ldquo;Science Out of the Ivory Tower: Scientific Abstract Simplification for Everyone&rdquo; <a href="https://drive.google.com/file/d/1zKazj-khPamNUSwZMxdbOqQMQ8vYFEfg/view?usp=share_link">here</a>.</p>
 </li>
 <li>
-<p>(May 10, 2023) I uploaded a LaTeX poster template to <em>Overleaf</em>. The template, based on <a href="https://github.com/anishathalye/gemini">Gemini</a>, is minimal and modern, and features Indiana University's official color palette. You can find the template <a href="https://www.overleaf.com/latex/templates/indiana-university-iu-poster-template/pvpryrsjnczb">here</a>, or simply search for "IU poster" in the Overleaf gallery.</p>
+<p>(May 10, 2023) I uploaded a LaTeX poster template to <em>Overleaf</em>. The template, based on <a href="https://github.com/anishathalye/gemini">Gemini</a>, is minimal and modern, and features Indiana University&rsquo;s official color palette. You can find the template <a href="https://www.overleaf.com/latex/templates/indiana-university-iu-poster-template/pvpryrsjnczb">here</a>, or simply search for &ldquo;IU poster&rdquo; in the Overleaf gallery.</p>
 </li>
 <li>
-<p>(Apr 14, 2023) I gave a lightning talk and presented a poster titled "The Many Voices of the Detached: Revisiting the Disputed Writings of Lu Xun and Zhou Zuoren" at the <em>IDAH HASTAC Symposium 2023</em>.</p>
+<p>(Apr 14, 2023) I gave a lightning talk and presented a poster titled &ldquo;The Many Voices of the Detached: Revisiting the Disputed Writings of Lu Xun and Zhou Zuoren&rdquo; at the <em>IDAH HASTAC Symposium 2023</em>.</p>
 </li>
 <li>
-<p>(Apr 13, 2023) I gave a guest lecture titled "Authorship Attribution: An Introduction" for Dr. Allen Riddell's <em>Digital Humanities</em> course.</p>
+<p>(Apr 13, 2023) I gave a guest lecture titled &ldquo;Authorship Attribution: An Introduction&rdquo; for Dr. Allen Riddell&rsquo;s <em>Digital Humanities</em> course.</p>
 </li>
 <li>
 <p>(Jan 9, 2023) I began working with Dr. Allen Riddell on the IARPA <a href="https://www.iarpa.gov/research-programs/hiatus">HIATUS (Human Interpretable Attribution of Text Using Underlying Structure)</a> Task Three.</p>
@@ -396,22 +388,22 @@ DualReasoning shows great promise in incorporating messy medication information 
 <p>(Nov 19, 2022) We launched our AI on <a href="https://huggingface.co/haining/scientific_abstract_simplification">Hugging Face</a>. It rewrites complex scientific abstracts into simpler yet accurate versions, helping lay audiences enjoy the fruits of open science.</p>
 </li>
 <li>
-<p>(Nov 14, 2022) I gave a guest lecture titled "Modern Stylometry: Theory &amp; Practice" at <em>Wuhan University</em>.</p>
+<p>(Nov 14, 2022) I gave a guest lecture titled &ldquo;Modern Stylometry: Theory &amp; Practice&rdquo; at <em>Wuhan University</em>.</p>
 </li>
 <li>
-<p>(Nov 4, 2022) I presented "Protecting Author Identity with Bible-Reading Artificial Intelligence" and won 🥈 in <a href="https://drf-ils.github.io/2022/">the <em>ILS Doctoral Research Forum 2022</em></a>.</p>
+<p>(Nov 4, 2022) I presented &ldquo;Protecting Author Identity with Bible-Reading Artificial Intelligence&rdquo; and won 🥈 in <a href="https://drf-ils.github.io/2022/">the <em>ILS Doctoral Research Forum 2022</em></a>.</p>
 </li>
 <li>
 <p>(Aug 22, 2022) I worked with Dr. Kahyun Choi as an Associate Instructor in her <em>Music Data Mining</em> course that fall.</p>
 </li>
 <li>
-<p>(Aug 15, 2022) Our new paper <a href="https://arxiv.org/abs/2208.07395">"Reproduction and Replication of an Adversarial Stylometry Experiment"</a> was released on arXiv.</p>
+<p>(Aug 15, 2022) Our new paper <a href="https://arxiv.org/abs/2208.07395">&ldquo;Reproduction and Replication of an Adversarial Stylometry Experiment&rdquo;</a> was released on arXiv.</p>
 </li>
 <li>
-<p>(Jun 28, 2022) I presented our paper "The Many Voices of Du Ying: Revisiting the Disputed Writings of Lu Xun and Zhou Zuoren" at <em>DH 2022</em>. The Book of Abstracts is <a href="https://web.archive.org/web/20220726153630/https://dh2022.dhii.asia/dh2022bookofabsts.pdf">available here</a>. <a href="https://confit.atlas.jp/guide/event/dh2022/session/LP7-03/entries">Watch the presentation</a> if registered.</p>
+<p>(Jun 28, 2022) I presented our paper &ldquo;The Many Voices of Du Ying: Revisiting the Disputed Writings of Lu Xun and Zhou Zuoren&rdquo; at <em>DH 2022</em>. The Book of Abstracts is <a href="https://web.archive.org/web/20220726153630/https://dh2022.dhii.asia/dh2022bookofabsts.pdf">available here</a>. <a href="https://confit.atlas.jp/guide/event/dh2022/session/LP7-03/entries">Watch the presentation</a> if registered.</p>
 </li>
 <li>
-<p>(Jun 14, 2022) Our paper "Mandarin Tone Sandhi Realization: Evidence from Large Speech Corpora" was accepted by the <em>23rd INTERSPEECH Conference (INTERSPEECH 2022)</em>.</p>
+<p>(Jun 14, 2022) Our paper &ldquo;Mandarin Tone Sandhi Realization: Evidence from Large Speech Corpora&rdquo; was accepted by the <em>23rd INTERSPEECH Conference (INTERSPEECH 2022)</em>.</p>
 </li>
 <li>
 <p>(May 4, 2022) I was accepted into the <em>2022–2023 Institute for Digital Arts &amp; Humanities (IDAH) Humanities, Arts, Science, and Technology Alliance and Collaboratory (HASTAC) Scholarship</em> program and began working on <em>Leveraging Small Humanities Datasets With Few-Shot Learning: A Case Study in Stylometry</em>.</p>
@@ -423,46 +415,46 @@ DualReasoning shows great promise in incorporating messy medication information 
 <p>(May 1, 2022) Scripts for generating the <em>Chinese Cross-Topic Authorship Attribution (CCTAA) Corpus</em> and running baselines were hosted on <a href="https://codeberg.org/haining/cctaa">Codeberg</a>.</p>
 </li>
 <li>
-<p>(Apr 14, 2022) I gave a guest lecture titled "Authorship Attribution: A Case Study with Classical Chinese" at <em>ILS Z-764/657 Digital Humanities</em>, Indiana University Bloomington.</p>
+<p>(Apr 14, 2022) I gave a guest lecture titled &ldquo;Authorship Attribution: A Case Study with Classical Chinese&rdquo; at <em>ILS Z-764/657 Digital Humanities</em>, Indiana University Bloomington.</p>
 </li>
 <li>
-<p>(Apr 13, 2022) I was accepted as a <a href="https://cci.drexel.edu/mrc/leading/">LIS Education and Data Science Integrated Network Group</a> (<em>LEADING</em>) Fellow and worked with Montana State University Library on the project "TL;DR it": Automating Article Synopses for Search Engine Optimization and Citizen Science.</p>
+<p>(Apr 13, 2022) I was accepted as a <a href="https://cci.drexel.edu/mrc/leading/">LIS Education and Data Science Integrated Network Group</a> (<em>LEADING</em>) Fellow and worked with Montana State University Library on the project &ldquo;TL;DR it&rdquo;: Automating Article Synopses for Search Engine Optimization and Citizen Science.</p>
 </li>
 <li>
-<p>(Apr 4, 2022) Our paper "CCTAA: A Reproducible Corpus for Chinese Authorship Attribution Research" was accepted by the <a href="https://lrec2022.lrec-conf.org/en/">13th European Language Resources Association's <em>Language Resources and Evaluation Conference</em> (LREC 2022)</a>.</p>
+<p>(Apr 4, 2022) Our paper &ldquo;CCTAA: A Reproducible Corpus for Chinese Authorship Attribution Research&rdquo; was accepted by the <a href="https://lrec2022.lrec-conf.org/en/">13th European Language Resources Association&rsquo;s <em>Language Resources and Evaluation Conference</em> (LREC 2022)</a>.</p>
 </li>
 <li>
-<p>(Mar 4, 2022) Our papers "Minimum Text Length for Chinese Authorship Attribution" and "The Many Voices of Du Ying: Revisiting the Disputed Writings of Lu Xun and Zhou Zuoren" were accepted by <a href="https://dhunbound2022.ach.org/"><em>DH Unbound 2022</em></a> and <a href="https://dh2022.adho.org/home"><em>DH 2022</em></a>, respectively.</p>
+<p>(Mar 4, 2022) Our papers &ldquo;Minimum Text Length for Chinese Authorship Attribution&rdquo; and &ldquo;The Many Voices of Du Ying: Revisiting the Disputed Writings of Lu Xun and Zhou Zuoren&rdquo; were accepted by <a href="https://dhunbound2022.ach.org/"><em>DH Unbound 2022</em></a> and <a href="https://dh2022.adho.org/home"><em>DH 2022</em></a>, respectively.</p>
 </li>
 <li>
-<p>(Dec 22, 2021) I gave a guest lecture titled "Authorship Attribution: Theory &amp; Practice" at <em>Shanghai Normal University</em>.</p>
+<p>(Dec 22, 2021) I gave a guest lecture titled &ldquo;Authorship Attribution: Theory &amp; Practice&rdquo; at <em>Shanghai Normal University</em>.</p>
 </li>
 <li>
-<p>(Nov 19, 2021) I presented our study "The Challenge of Vernacular and Classical Chinese Cross-Register Authorship Attribution" at <em>CHR 2021</em>. Check out the <a href="http://ceur-ws.org/Vol-2989/long_paper41.pdf"><em>Proceedings of the Conference on Computational Humanities Research 2021</em></a>.</p>
+<p>(Nov 19, 2021) I presented our study &ldquo;The Challenge of Vernacular and Classical Chinese Cross-Register Authorship Attribution&rdquo; at <em>CHR 2021</em>. Check out the <a href="http://ceur-ws.org/Vol-2989/long_paper41.pdf"><em>Proceedings of the Conference on Computational Humanities Research 2021</em></a>.</p>
 </li>
 <li>
-<p>(Nov 12, 2021) Katherine Morrison, Meredith Dedema, and I organized <a href="https://ils-drf.github.io/">the <em>ILS Doctoral Research Forum 2021</em></a>. I won 🥉 in the contest with my presentation "The Challenge of Vernacular and Classical Chinese Cross-Register Authorship Attribution."</p>
+<p>(Nov 12, 2021) Katherine Morrison, Meredith Dedema, and I organized <a href="https://ils-drf.github.io/">the <em>ILS Doctoral Research Forum 2021</em></a>. I won 🥉 in the contest with my presentation &ldquo;The Challenge of Vernacular and Classical Chinese Cross-Register Authorship Attribution.&rdquo;</p>
 </li>
 <li>
 <p>(Nov 1, 2021) I gave a guest lecture on modern stylometry, authorship attribution, and adversarial stylometry at <em>Soochow University</em>.</p>
 </li>
 <li>
-<p>(Oct 13, 2021) I gave a guest lecture on adversarial stylometry in Dr. Allen Riddell's <em>Social Media Mining</em> course.</p>
+<p>(Oct 13, 2021) I gave a guest lecture on adversarial stylometry in Dr. Allen Riddell&rsquo;s <em>Social Media Mining</em> course.</p>
 </li>
 <li>
 <p>(Sep 16, 2021) The <em>Cross-Register Authorship Attribution Corpus</em> (v1.0) was released on <a href="https://zenodo.org/record/5513043">Zenodo</a>.</p>
 </li>
 <li>
-<p>(Sep 3, 2021) Our paper "The Challenge of Vernacular and Classical Chinese Cross-Register Authorship Attribution" was accepted by <a href="https://2021.computational-humanities-research.org/conference/">the <em>Second Conference on Computational Humanities Research</em></a> (<em>CHR 2021</em>).</p>
+<p>(Sep 3, 2021) Our paper &ldquo;The Challenge of Vernacular and Classical Chinese Cross-Register Authorship Attribution&rdquo; was accepted by <a href="https://2021.computational-humanities-research.org/conference/">the <em>Second Conference on Computational Humanities Research</em></a> (<em>CHR 2021</em>).</p>
 </li>
 <li>
-<p>(Sep 1, 2021) I presented our paper <a href="https://aclanthology.org/2021.ranlp-1.132.pdf">"A Call for Clarity in Contemporary Authorship Attribution Evaluation"</a> at <em>RANLP 2021</em> via Zoom.</p>
+<p>(Sep 1, 2021) I presented our paper <a href="https://aclanthology.org/2021.ranlp-1.132.pdf">&ldquo;A Call for Clarity in Contemporary Authorship Attribution Evaluation&rdquo;</a> at <em>RANLP 2021</em> via Zoom.</p>
 </li>
 <li>
 <p>(Aug 17, 2021) The <em>Reproducible Authorship Attribution Benchmark Tasks</em> (RAABT v1.0) was released on <a href="https://zenodo.org/record/5213898">Zenodo</a>.</p>
 </li>
 <li>
-<p>(Jun 3, 2021) We presented our paper "Cross-Register Authorship Attribution Using Vernacular and Classical Chinese Texts" at <em>DH Benelux 2021</em>.</p>
+<p>(Jun 3, 2021) We presented our paper &ldquo;Cross-Register Authorship Attribution Using Vernacular and Classical Chinese Texts&rdquo; at <em>DH Benelux 2021</em>.</p>
 </li>
 <li>
 <p>(May 17–18, 2021) I gave talks at <em>Nankai University</em> and <em>Shanghai Normal University</em> on the topic of modern stylometry and authorship attribution.</p>
@@ -473,13 +465,13 @@ DualReasoning shows great promise in incorporating messy medication information 
 </p>
 </li>
 <li>
-<p>(Apr 16, 2021) Our long abstract <a href="https://doi.org/10.5281/zenodo.4886596">"Cross-Register Authorship Attribution Using Vernacular and Classical Chinese Texts"</a> was accepted by the <a href="https://web.archive.org/web/20220628084043/https://2021.dhbenelux.org/"><em>Digital Humanities Benelux 2021</em></a> (<em>DH Benelux 2021</em>).</p>
+<p>(Apr 16, 2021) Our long abstract <a href="https://doi.org/10.5281/zenodo.4886596">&ldquo;Cross-Register Authorship Attribution Using Vernacular and Classical Chinese Texts&rdquo;</a> was accepted by the <a href="https://web.archive.org/web/20220628084043/https://2021.dhbenelux.org/"><em>Digital Humanities Benelux 2021</em></a> (<em>DH Benelux 2021</em>).</p>
 </li>
 <li>
-<p>(Jan 11, 2021) Our long paper <a href="https://aclanthology.org/2021.eacl-main.97.pdf">"Mode Effects' Challenge to Authorship Attribution"</a> was accepted by <a href="https://2021.eacl.org/">the <em>16th Conference of the European Chapter of the Association for Computational Linguistics</em></a> (<em>EACL 2021</em>).</p>
+<p>(Jan 11, 2021) Our long paper <a href="https://aclanthology.org/2021.eacl-main.97.pdf">&ldquo;Mode Effects&rsquo; Challenge to Authorship Attribution&rdquo;</a> was accepted by <a href="https://2021.eacl.org/">the <em>16th Conference of the European Chapter of the Association for Computational Linguistics</em></a> (<em>EACL 2021</em>).</p>
 </li>
 <li>
-<p>(Nov 16, 2020) I gave a talk at <a href="https://cl.indiana.edu/clingding.html"><em>Clingding@IU</em></a> about the progress we made on the paper "Mode Effects' Challenge to Authorship Attribution."</p>
+<p>(Nov 16, 2020) I gave a talk at <a href="https://cl.indiana.edu/clingding.html"><em>Clingding@IU</em></a> about the progress we made on the paper &ldquo;Mode Effects&rsquo; Challenge to Authorship Attribution.&rdquo;</p>
 </li>
 </ul>
 <p><br></p>
@@ -493,7 +485,7 @@ Built with <a href="http://getpelican.com" target="_blank">Pelican</a> using <a 
 </p></footer>  </main>
 
 
-<script src="/static/site.js?v=4" defer></script>
+<script src="/static/site.js?v=5" defer></script>
 <script src="/static/plates.js?v=19" defer></script>
 <script src="/static/chat-widget.js?v=10" defer></script>
 <script src="/static/bolaud.js?v=8" defer></script>

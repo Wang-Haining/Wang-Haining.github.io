@@ -65,14 +65,15 @@
   /* Home: wrap each news date "(Mon D, YYYY)" in a span for styling; the text itself is unchanged. */
   function markNewsDates() {
     document.querySelectorAll(".page-home > div > ul > li").forEach(function (li) {
-      var n = li.firstChild;
+      var box = li.firstElementChild && li.firstElementChild.tagName === "P" ? li.firstElementChild : li; // Markdown may wrap the entry in a <p>
+      var n = box.firstChild;
       while (n && n.nodeType === 3 && !n.textContent.trim()) n = n.nextSibling;
       if (!n || n.nodeType !== 3) return;
       var m = n.textContent.match(/^\s*(\([A-Z][a-z]{2}[^)]*\d{4}\))/);
       if (!m) return;
       var span = document.createElement("span"); span.className = "news-date"; span.textContent = m[1];
       n.textContent = n.textContent.slice(n.textContent.indexOf(m[1]) + m[1].length);
-      li.insertBefore(span, n);
+      box.insertBefore(span, n);
     });
   }
 
