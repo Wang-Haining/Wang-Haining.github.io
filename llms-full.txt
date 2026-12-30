@@ -108,6 +108,8 @@ Hi 👋, I'm a postdoctoral fellow in Biostatistics and Health Data Science at t
 
 ### What's New
 
+* (Dec 29, 2026) Our new preprint ["Conflict-of-Interest Rules in Grant Review Can Be Gamed"](https://arxiv.org/abs/2612.45574) is now on *arXiv*! 🎉
+
 * (Dec 28, 2026) My paper ["Ending the NIH Embargo Accelerated Public Access to Funded Research, But Substantial Delays Remain"](https://doi.org/10.1073/pnas.2632834124) is now online at *PNAS*! 🎉
 
 * (Dec 25, 2026) Two of our papers are up! 🎉
