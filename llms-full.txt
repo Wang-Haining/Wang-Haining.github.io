@@ -327,6 +327,7 @@ DualReasoning shows great promise in incorporating messy medication information 
 
 ## Preprints
 
+- Wang, H., & Su, J. (2026). Conflict-of-interest rules in grant review can be gamed. *arXiv*. https://arxiv.org/abs/2612.45574 (pdf: https://arxiv.org/pdf/2612.45574, code: https://github.com/Wang-Haining/RbR) [topics: metasci]
 - Xiong, C., Wang, H., Jiang, S., Wang, Y., Liu, X., Tu, W., Lai, D., Song, Q., Yang, B., Liangpunsakul, S., & Su, J. (2026). Social determinants of health and alcohol-associated hepatitis in the All of Us Research Program. *medRxiv*. https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1 (pdf: https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1.full.pdf) [topics: health]
 - Wang, H., Chen, Y., Arif, M., Pal, D., Xiong, C., Liu, H., Liangpunsakul, S., Desai, A. P., Tu, W., Gawrieh, S., & Su, J. (2026). MedDx, a training-free AI phenotyping model, identifies alcohol use disorder in cirrhosis with hepatologist-level agreement. *medRxiv*. https://doi.org/10.64898/2026.11.25.26368618 (pdf: https://www.medrxiv.org/content/10.64898/2026.11.25.26368618v1.full.pdf, code: https://github.com/Su-informatics-lab/aud) [topics: nlp, health]
 - Wang, H., & Su, J. (2026). Funding deadlines act as a zeitgeber for science. *bioRxiv*. https://doi.org/10.64898/2026.10.10.758253 (pdf: https://www.biorxiv.org/content/10.64898/2026.10.10.758253v1.full.pdf, code: https://github.com/Wang-Haining/zeitgeber) [topics: metasci]
@@ -410,6 +411,11 @@ Open-source tools, corpora, and packages from my research.
 # Publications and preprints (public)
 
 Each entry: citation, link, and abstract or summary. Haining Wang is 'Wang, H.'.
+
+## Wang & Su (2026), Conflict-of-interest rules in grant review can be gamed, arXiv:2612.45574
+Link: https://arxiv.org/abs/2612.45574
+
+Conflict-of-interest rules aim to protect impartiality but can let applicants exclude a reviewer by recruiting someone from that reviewer's institution. Whether applicants exploit this opportunity and with what consequences remain unclear. We analyzed over 57,000 funded applications in the US, the UK, and Switzerland. Across all four funders, opportunities to exclude closely matched reviewers were common. At the US National Institutes of Health (NIH), applicants appeared to recruit more often from recently listed reviewers' institutions than from former reviewers' institutions, even when recruitment meant sharing grant leadership, one of the costliest ways to trigger recusal. For the three best-matched reviewers' institutions, the excess was 4.5 per 1,000 institutions (95% CI -0.5 to 9.3) and 2.6 after adjustment for prior collaboration and funding. For a funding-line proposal, historical review scores suggest that excluding a reviewer who would score it two points too harshly on NIH's nine-point scale could raise its funding chances from 23% to 50%. Panels generally stood to lose less expertise from institutional ties than from recent collaborations. Targeted recruitment could make institutional exclusions just as costly. Funders could protect expertise by adopting practices in use elsewhere, including substitute reviewers, less predictable panel membership, and narrower conflict rules.
 
 ## Herring et al. (forthcoming), Can LLMs do computer-mediated discourse analysis?, Language@Internet
 Link: (no public link yet)

@@ -675,6 +675,74 @@
     return { cols: cols, rows: rows };
   }
 
+  // ── Recusal by recruitment, as a network. Reviewers sit around a proposal, the better matched the closer; the nearest
+  //    three eligible ones are its panel. Three ties take a reviewer out in turn: a shared institution (a distant reviewer,
+  //    no expertise lost), a joint paper (the third nearest, 7%), and a recruit from the second nearest's institution
+  //    (pop color, 16%). The panel then has to reach out to someone farther away. Ranks and losses follow Fig. 1a. ──
+  var ICON = {
+    person: [".XXX.", ".XXX.", ".XXX.", "..X..", "XXXXX", "XXXXX"],
+    house: ["...X...", "..XXX..", ".XXXXX.", "XXXXXXX", ".XXXXX.", ".XX.XX.", ".XX.XX."],
+    page: ["XXXX..", "XXXXX.", "XXXXXX", "X....X", "XXXXXX", "X....X", "XXXXXX"],
+    gem: ["..X..", ".XXX.", "XXXXX", ".XXX.", "..X.."],
+    "0": ["XXX", "X.X", "X.X", "X.X", "XXX"], "7": ["XXX", "..X", "..X", ".X.", ".X."],
+    "1": [".X.", "XX.", ".X.", ".X.", "XXX"], "6": ["XXX", "X..", "XXX", "X.X", "XXX"],
+    "%": ["X.X", "..X", ".X.", "X..", "X.X"]
+  };
+  var CONFLICT = [ // who is out, who steps in, the tie's path (from the applicants to the reviewer), its icon, the loss
+    { out: 4, path: [[5, 6], [5, 3], [43, 3], [43, 5]], icon: "house", at: [14, 3], tie: "same institution", loss: "0%" },
+    { out: 2, next: 3, path: [[5, 6], [5, 3], [35, 3], [35, 14]], icon: "page", at: [14, 3], tie: "joint paper", loss: "7%" },
+    { out: 1, next: 3, path: [[8, 33], [27, 33], [27, 32]], icon: "house", at: [19, 33], tie: "recruit", loss: "16%", hi: true }
+  ];
+  function network(svg, t) {
+    var cols = 53, rows = 38, bg = el("g", {}, svg), far = el("g", { opacity: 0.6 }, svg), g = el("g", {}, svg);
+    var P = [20, 18], R = [[27, 9], [27, 28], [35, 18], [40, 26], [43, 9], [49, 17]]; // reviewers, by distance from the proposal
+    var f = t ? frame(t) % 112 : 111, k = f < 32 ? 0 : f < 64 ? 1 : 2, C = CONFLICT[k], p = f - k * 32;
+    var out = p >= 14, linked = p >= 18; // the tie grows, the reviewer steps aside, the panel finds a replacement
+    function icon(to, name, cx, cy, kind, hi) {
+      var m = ICON[name], q0 = Math.round(cx - (m[0].length - 1) / 2), r0 = Math.round(cy - (m.length - 1) / 2);
+      m.forEach(function (row, r) { for (var q = 0; q < row.length; q++) if (row[q] === "X") glyph(to, q0 + q, r0 + r, kind, "", hi); });
+    }
+    function cells(a, b) { // grid cells on the segment a-b
+      var n = Math.max(Math.abs(b[0] - a[0]), Math.abs(b[1] - a[1])), o = [];
+      for (var i = 0; i <= n; i++) o.push([Math.round(a[0] + (b[0] - a[0]) * i / n), Math.round(a[1] + (b[1] - a[1]) * i / n)]);
+      return o;
+    }
+    function link(a, b, trimA, trimB, hi) {
+      var d = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      for (var u = trimA; u <= d - trimB; u += 1) el("circle", { cx: (a[0] + (b[0] - a[0]) * u / d) * S + 5, cy: (a[1] + (b[1] - a[1]) * u / d) * S + 5, r: 2.6, "class": hi ? "pl-h" : "pl-g" }, g);
+    }
+    function label(x, y, txt, anchor, hi) {
+      var e = el("text", { x: x, y: y, fill: hi ? "var(--pl-hi, var(--pal-pop, #ffd23f))" : "rgba(255,255,255,0.8)", style: "font-size:19px;font-weight:400;text-anchor:" + anchor }, g);
+      e.textContent = txt;
+    }
+    glow(bg, 370, 180, 210, 0.16);
+    var seats = [0, 1, 2];
+    if (out) seats = seats.filter(function (x) { return x !== C.out; });
+    if (linked && C.next) seats.push(C.next);
+    seats.forEach(function (x) { link(P, R[x], 3.4, 4.6, C.hi && x === C.next); });
+    link([5, 18], P, 3.6, 3.4);
+    icon(g, "gem", P[0], P[1], "diamond");
+    R.forEach(function (c, x) {
+      var gone = out && x === C.out, on = seats.indexOf(x) >= 0;
+      icon(gone || on ? g : far, "person", c[0], c[1], gone ? "ring" : on ? "tile" : "disc", gone && C.hi);
+    });
+    icon(g, "person", 5, 10, "tile"); icon(g, "person", 5, 20, "tile");
+    if (C.hi) icon(g, "person", 5, 33, "tile", true);
+    var way = [];
+    for (var i = 1; i < C.path.length; i++) way = way.concat(cells(C.path[i - 1], C.path[i]).slice(i > 1 ? 1 : 0));
+    var grown = Math.round(way.length * Math.max(0, Math.min(1, (p - 4) / 9)));
+    way.slice(0, grown).forEach(function (c) { if (Math.abs(c[0] - C.at[0]) > 4 || c[1] !== C.at[1]) glyph(g, c[0], c[1], "disc", "", C.hi); });
+    if (way.slice(0, grown).some(function (c) { return c[0] >= C.at[0]; })) icon(g, C.icon, C.at[0], C.at[1], "tile", C.hi);
+    if (C.hi) label(82, 314, C.tie, "start", true); else if (grown) label(190, 20, C.tie, "start");
+    if (linked) {
+      var x0 = 53;
+      C.loss.split("").reverse().forEach(function (ch) { x0 -= ICON[ch][0].length; icon(g, ch, x0 + (ICON[ch][0].length - 1) / 2, 34, "tile", C.hi); x0 -= 1; });
+      label(x0 * S - 2, 338, "expertise", "end", C.hi); label(x0 * S - 2, 360, "lost", "end", C.hi);
+    }
+    label(0, 262, "applicants", "start"); label(530, 14, "reviewers", "end"); label(190, 216, "proposal", "end");
+    return { cols: cols, rows: rows };
+  }
+
   var PLATES = [
     { draw: elephant, animate: true, label: "An elephant drawn in glyphs; its trunk wiggles",
       note: 'Four parameters fit an elephant; the fifth wiggles its trunk. <a href="/teaching/">Under Five</a>' },
@@ -691,7 +759,7 @@
     { draw: ticket, animate: true, label: "A tilted golden ticket spelled in the letters of lottery; its stub reads GOLDEN TICKET",
       note: 'On more than 10,000 rejected conference papers, the golden ticket picked like a lottery. The panel&rsquo;s plain average picked papers that went on to be cited more. <a href="https://arxiv.org/abs/2609.19552">Golden ticket</a>' },
     { draw: padlock, animate: true, label: "An open padlock whose body spells PMC",
-      note: 'Ending NIH&rsquo;s 12-month embargo opened about one in five more funded papers to the public within four months, compared with similar papers. In the first week, almost nothing changed. <a href="https://arxiv.org/abs/2609.14842">Embargo</a>' },
+      note: 'Ending NIH&rsquo;s 12-month embargo opened about one in five more funded papers to the public within four months, compared with similar papers. In the first week, almost nothing changed. <a href="https://doi.org/10.1073/pnas.2632834124">Embargo</a>' },
     { draw: doors, label: "Ten doorways, three of them shut",
       note: 'In FY2026 NSF funded about 30% fewer new research projects. Newcomers kept their share, about a third, through fewer doors. <a href="https://doi.org/10.31235/osf.io/9qpb7_v1">Newcomers</a>' },
     { draw: tally, animate: true, label: "Nine five-bar tally gates, three of them hollow",
@@ -711,7 +779,9 @@
     { draw: calendar, animate: true, needs: "cal", label: "A year of bioRxiv preprints, one mark per day",
       note: 'Every new bioRxiv preprint of 2025, one mark per day. Crosses: NIH R01 due dates. In the four weeks before each (bright), the US share of preprints ticks up. <a href="https://doi.org/10.64898/2026.10.10.758253">Zeitgeber</a>' },
     { draw: liver, animate: true, label: "A liver spelled in the letters of clinical notes; a reading line lights up about six in ten of its cells",
-      note: 'Among patients with cirrhosis, about six in ten with alcohol use disorder had no diagnosis code for it. Reading their clinical notes, MedDx found nearly all of them. <a href="https://doi.org/10.64898/2026.11.25.26368618">MedDx</a>' }
+      note: 'Among patients with cirrhosis, about six in ten with alcohol use disorder had no diagnosis code for it. Reading their clinical notes, MedDx found nearly all of them. <a href="https://doi.org/10.64898/2026.11.25.26368618">MedDx</a>' },
+    { draw: network, animate: true, label: "A network of applicants, a proposal and its reviewers; a recruit from a well-matched reviewer's institution forces that reviewer out, and the panel reaches for someone farther away",
+      note: 'Reviewers step aside for a shared institution or a recent joint paper: the price of impartiality. At NIH, the first usually costs little expertise. Recruit someone to trigger it on purpose, and the cost jumps. <a href="https://arxiv.org/abs/2612.45574">Recusal</a>' }
   ];
 
   function mount() {
