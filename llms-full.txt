@@ -382,7 +382,7 @@ Open-source tools, corpora, and packages from my research.
 
 - [*MedDx*](https://github.com/Su-informatics-lab/aud): A skill for diagnosing alcohol use disorder from clinical notes, with hepatologist-level performance ([preprint](https://doi.org/10.64898/2026.11.25.26368618)).
 
-- [*DualR*](https://dualr.hainingwang.org): A web app that turns a medication list into a disease-risk score, using what a language model knows about drugs and diseases. Tested on more than 1.3 million people, it flagged alcohol use disorder more than 300 days before diagnosis.
+- [*DualR*](https://dualr.hainingwang.org): Early detection of alcohol use disorder, hypertension, and type 2 diabetes using only a person's medication list.
 
 - [*your-voice*](https://github.com/Wang-Haining/your_voice): A skill that learns your writing style from your own samples and revises AI drafts across three passes so they read like you, not generic AI.
 
