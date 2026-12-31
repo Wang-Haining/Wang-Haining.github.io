@@ -81,7 +81,8 @@
   function labelResources() {
     var SOURCES = [[/github\.com/, "GitHub", "fa-brands fa-github"], [/zenodo\.org/, "Zenodo", "fa-solid fa-database"],
                    [/pypi\.org/, "PyPI", "fa-brands fa-python"], [/overleaf\.com/, "Overleaf", "fa-solid fa-file-lines"],
-                   [/huggingface\.co/, "Hugging Face", "fa-solid fa-cube"], [/codeberg\.org/, "Codeberg", "fa-solid fa-code"]];
+                   [/huggingface\.co/, "Hugging Face", "fa-solid fa-cube"], [/codeberg\.org/, "Codeberg", "fa-solid fa-code"],
+                   [/dualr\.hainingwang\.org/, "Web app", "fa-solid fa-globe"]];
     document.querySelectorAll(".page-resource > div > ul > li").forEach(function (li) {
       var a = li.querySelector("a"); if (!a) return;
       a.classList.add("res-name");
