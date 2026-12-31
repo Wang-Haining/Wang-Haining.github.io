@@ -380,6 +380,8 @@ Open-source tools, corpora, and packages from my research.
 
 ## AI/Agent
 
+- [*MedDx*](https://github.com/Su-informatics-lab/aud): A skill that lets an open-weight language model read clinical notes and identify alcohol use disorder, with no training. In patients with cirrhosis, it reaches hepatologist-level agreement ([preprint](https://doi.org/10.64898/2026.11.25.26368618)). For research, not for diagnosing individual patients.
+
 - [*your-voice*](https://github.com/Wang-Haining/your_voice): A skill that learns your writing style from your own samples and revises AI drafts across three passes so they read like you, not generic AI.
 
 - [*AInotator*](https://github.com/Wang-Haining/ainotator): Annotate computer-mediated discourse with LLMs to capture communicative acts, politeness strategies, and meta-acts. Supports multiple model backends and provides reproducible, theory-grounded annotations for large-scale CMC research.
